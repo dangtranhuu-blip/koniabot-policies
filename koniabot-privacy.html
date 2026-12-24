@@ -1,91 +1,233 @@
-# KoniaBot Privacy Policy
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KoniaBot Privacy Policy | KONIA</title>
 
-**Effective Date:** December 24, 2026  
-**Last Updated:** December 24, 2026
+<style>
+* { box-sizing: border-box; }
 
-## 1. Introduction
+body {
+    margin: 0;
+    background: #f4f6fa;
+    color: #334155;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.75;
+}
 
-KoniaBot is an AI-powered technical support assistant developed for internal use by **KONIA** ("KONIA", "we", "our", or "us").
+.header {
+    background: #142b4a;
+    color: white;
+    padding: 48px 20px;
+}
 
-KoniaBot operates through Microsoft Teams as a communication interface. Microsoft Teams is used to receive user questions and display responses. The core processing, knowledge retrieval, and AI response generation are handled by KONIA's backend API and supporting services.
+.header-content {
+    max-width: 900px;
+    margin: auto;
+}
 
-## 2. Information We Process
+.brand {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #9dbce2;
+}
 
-When users interact with KoniaBot, the system may process:
+.header h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
 
-- Microsoft Teams user identifiers.
-- User-submitted questions and messages.
-- Conversation identifiers and conversation history.
-- Product names and technical information included in questions.
-- Relevant technical documents and Knowledge Base content retrieved to answer questions.
-- AI-generated responses.
-- Technical logs and timestamps associated with system operations.
+.header p {
+    color: #d4dfed;
+    margin: 5px 0;
+}
 
-Users should avoid submitting passwords, authentication credentials, personal financial information, or other sensitive personal information through KoniaBot.
+.container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
 
-## 3. How KoniaBot Works
+.content {
+    background: white;
+    padding: 40px 48px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
 
-The processing workflow is as follows:
+h2 {
+    color: #17365d;
+    font-size: 20px;
+    margin-top: 32px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5eaf1;
+}
 
-1. A user submits a question through Microsoft Teams.
-2. KoniaBot forwards the message to KONIA's backend API.
-3. The backend API identifies the relevant product and searches the corresponding Knowledge Base.
-4. Relevant technical information is selected and assembled.
-5. The selected information and original question may be sent to Google Gemini to generate an answer.
-6. The backend API receives the generated answer and returns it to Microsoft Teams.
-7. KoniaBot displays the response to the user.
+h2:first-child {
+    margin-top: 0;
+}
 
-Microsoft Teams functions as the input and output interface. It does not perform Knowledge Base searches or AI answer generation.
+p { margin: 12px 0; }
 
-## 4. Third-Party Services
+ul {
+    padding-left: 24px;
+}
 
+li {
+    margin-bottom: 7px;
+}
+
+.footer {
+    text-align: center;
+    padding: 28px 15px;
+    color: #7b8798;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .header h1 { font-size: 28px; }
+    .content { padding: 25px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <div class="brand">KONIA</div>
+        <h1>KoniaBot Privacy Policy</h1>
+        <p>Effective Date: December 24, 2026</p>
+        <p>Last Updated: December 24, 2026</p>
+    </div>
+</header>
+
+<main class="container">
+<div class="content">
+
+<h2>1. Introduction</h2>
+<p>
+KoniaBot is an AI-powered technical support assistant developed for
+internal use by <strong>KONIA</strong> ("KONIA", "we", "our", or "us").
+KoniaBot operates through Microsoft Teams as a communication interface.
+Microsoft Teams is used to receive user questions and display responses.
+The core processing, knowledge retrieval, and AI response generation
+are handled by KONIA's backend API and supporting services.
+</p>
+
+<h2>2. Information We Process</h2>
+<p>When users interact with KoniaBot, the system may process:</p>
+<ul>
+<li>Microsoft Teams user identifiers.</li>
+<li>User-submitted questions and messages.</li>
+<li>Conversation identifiers and conversation history.</li>
+<li>Product names and technical information included in questions.</li>
+<li>Relevant technical documents and Knowledge Base content retrieved to answer questions.</li>
+<li>AI-generated responses.</li>
+<li>Technical logs and timestamps associated with system operations.</li>
+</ul>
+<p>
+Users should avoid submitting passwords, authentication credentials,
+personal financial information, or other sensitive personal information
+that is not necessary for technical support.
+</p>
+
+<h2>3. How KoniaBot Works</h2>
+<p>The processing workflow is as follows:</p>
+<ol>
+<li>A user submits a question through Microsoft Teams.</li>
+<li>KoniaBot forwards the message to KONIA's backend API.</li>
+<li>The backend API identifies the relevant product and searches the corresponding Knowledge Base.</li>
+<li>Relevant technical information is selected and assembled.</li>
+<li>The selected information and original question may be sent to Google Gemini to generate an answer.</li>
+<li>The backend API receives the generated answer and returns it to Microsoft Teams.</li>
+<li>KoniaBot displays the response to the user.</li>
+</ol>
+<p>
+Microsoft Teams functions as the input and output interface. It does not
+perform Knowledge Base searches or AI answer generation.
+</p>
+
+<h2>4. Third-Party Services</h2>
+<p>
 KoniaBot may rely on third-party services to operate, including:
+</p>
+<ul>
+<li><strong>Microsoft Teams:</strong> Provides the communication interface through which users submit questions and receive responses.</li>
+<li><strong>Google Gemini:</strong> Processes questions and selected Knowledge Base information to generate AI-powered technical answers.</li>
+</ul>
+<p>
+Information sent to third-party services is subject to their applicable
+terms, privacy policies, and service configurations.
+</p>
 
-**Microsoft Teams:** Provides the communication interface through which users submit questions and receive responses.
+<h2>5. Data Storage and Retention</h2>
+<p>
+KONIA's backend systems may store conversation records, user identifiers,
+messages, generated responses, and related technical information to support
+conversation continuity, troubleshooting, system operation, and service
+improvement.
+</p>
+<p>
+Data retention periods depend on KONIA's internal operational and
+technical policies.
+</p>
 
-**Google Gemini:** Processes questions and selected Knowledge Base information to generate AI-powered technical answers.
-
-Information sent to third-party services is subject to their applicable terms, privacy policies, and service configurations.
-
-## 5. Data Storage and Retention
-
-KONIA's backend systems may store conversation records, user identifiers, messages, generated responses, and related technical information to support conversation continuity, troubleshooting, system operation, and service improvement.
-
-Data retention periods depend on KONIA's internal operational and technical policies.
-
-## 6. Data Access and Security
-
+<h2>6. Data Access and Security</h2>
+<p>
 Access to KoniaBot data and backend systems is managed by KONIA.
+KONIA applies appropriate technical and organizational measures intended
+to protect information against unauthorized access, disclosure,
+alteration, or destruction.
+</p>
 
-KONIA applies appropriate technical and organizational measures intended to protect information against unauthorized access, disclosure, alteration, or destruction.
-
-No internet-based service or data transmission method can be guaranteed to be completely secure.
-
-## 7. Internal Use
-
+<h2>7. Internal Use</h2>
+<p>
 KoniaBot is intended primarily for authorized KONIA employees and users.
+Information retrieved from the Knowledge Base may contain proprietary
+or confidential technical information.
+</p>
+<p>
+Users must follow KONIA's internal information security and confidentiality
+requirements.
+</p>
 
-Information retrieved from the Knowledge Base may contain proprietary or confidential technical information. Users must follow KONIA's internal information security and confidentiality requirements.
-
-## 8. AI-Generated Responses
-
-KoniaBot uses artificial intelligence to generate technical support responses.
-
-AI-generated answers may contain inaccuracies or incomplete information. Users should verify critical technical instructions against official product documentation and applicable KONIA support procedures.
-
+<h2>8. AI-Generated Responses</h2>
+<p>
+KoniaBot uses artificial intelligence to generate technical support
+responses. AI-generated answers may contain inaccuracies or incomplete
+information.
+</p>
+<p>
+Users should verify critical technical instructions against official
+product documentation and applicable KONIA support procedures.
 KoniaBot does not replace professional technical judgment.
+</p>
 
-## 9. Privacy Questions
+<h2>9. Contact</h2>
+<p>
+For questions or concerns regarding KoniaBot and the processing of
+information, please contact KONIA through its authorized support
+or management channels.
+</p>
 
-For questions or concerns regarding KoniaBot and the processing of information, please contact KONIA through its authorized support or management channels.
+<h2>10. Policy Updates</h2>
+<p>
+KONIA may update this Privacy Policy when KoniaBot's functionality,
+integrations, or data processing practices change.
+The latest version will be published on this page.
+</p>
 
-## 10. Policy Updates
+</div>
+</main>
 
-KONIA may update this Privacy Policy when KoniaBot's functionality, integrations, or data processing practices change.
+<footer class="footer">
+<strong>KoniaBot – Support Assistant</strong><br>
+Developed for KONIA.<br>
+&copy; 2026 KONIA. All rights reserved.
+</footer>
 
-The latest version will be published at this page.
-
----
-
-**KoniaBot – Support Assistant**  
-Developed for KONIA.
+</body>
+</html>
